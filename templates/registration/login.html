@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in · LitreVault</title>
+    <link rel="stylesheet" href="{% static 'css/app.css' %}">
+</head>
+
+<body class="login-body">
+    <div class="login-shell">
+        <div class="login-brand"><span class="brand-mark">LV</span><span>LitreVault</span></div>
+        <div class="login-card">
+            <p class="eyebrow">GENERATOR MANAGEMENT</p>
+            <h1>Welcome back</h1>
+            <p class="muted">Sign in to review your fuel records and running costs.</p>{% if form.errors %}<div
+                class="alert">Your username or password was not recognised.</div>{% endif %}<form method="post">{% csrf_token %}<label>Username<input class="field-input" type="text" name="username" autofocus
+                        required></label><label>Password<input class="field-input" type="password" name="password"
+                        required></label><button class="btn btn-primary btn-wide">Sign in</button></form>
+            <p class="login-note">Demo: <strong>tester</strong> / <strong>TesterPass123!</strong></p>
+        </div>
+        <p class="login-foot">A clearer view of every litre.</p>
+    </div>
+</body>
+
+</html>

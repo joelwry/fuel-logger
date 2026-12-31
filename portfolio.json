@@ -1,0 +1,27 @@
+{
+  "student_name": "[ADD VERIFIED STUDENT NAME]",
+  "student_email": "[ADD VERIFIED STUDENT EMAIL]",
+  "project_title": "LitreVault — Fuel & Generator Operations Tracker",
+  "short_description": "A Django application that helps homes and small businesses record generator fuel purchases, monitor runtime and estimated fuel consumption, and keep track of maintenance expenses and service dates.",
+  "project_type": "Full-stack web application",
+  "programme": "Fullstack Engineering Training",
+  "phase": "Phase 3 — Django Practical Project",
+  "technologies": [
+    "Python",
+    "Django",
+    "SQLite",
+    "Django ORM",
+    "Django Authentication",
+    "HTML",
+    "CSS",
+    "JSON",
+    "CSV"
+  ],
+  "github_repository": "[ADD REPOSITORY URL AFTER PUBLISHING]",
+  "demo_video": "[ADD DEMO VIDEO URL AFTER RECORDING]",
+  "screenshots": [
+    "screenshots/dashboard.png",
+    "screenshots/fuel-purchases.png"
+  ],
+  "defense_status": "completed"
+}
